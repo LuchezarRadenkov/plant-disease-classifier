@@ -1,0 +1,7 @@
+tensorflow>=2.16
+tensorflow-datasets
+scikit-learn
+pandas
+matplotlib
+# по желание, ако TFDS линкът не работи:
+# kagglehub
